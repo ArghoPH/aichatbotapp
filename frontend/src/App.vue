@@ -111,7 +111,7 @@
                       <i class="fa-solid fa-robot text-xs text-blue-300"></i>
                     </div>
 
-                    <span>Argho's Custom AI</span>
+                    <span>Ar AI</span>
 
                     <!-- Provider Name Hidden, if needed reopen -->
                     <!-- <span v-if="message.providerName"
